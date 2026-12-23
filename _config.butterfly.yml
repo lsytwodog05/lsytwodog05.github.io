@@ -11,6 +11,10 @@ nav:
 menu:
   首页: / || fas fa-home
   简历: /resume/ || fas fa-id-card
+  AI Infra || fas fa-microchip:
+    全部文章: /categories/AI-Infra/ || fas fa-list
+    MUSA 学习笔记: /categories/AI-Infra/MUSA/ || fas fa-book
+    面试拾遗: /categories/AI-Infra/面试拾遗/ || fas fa-comments
   归档: /archives/ || fas fa-archive
   标签: /tags/ || fas fa-tags
   分类: /categories/ || fas fa-folder-open

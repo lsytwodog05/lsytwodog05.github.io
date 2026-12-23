@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img" aria-labelledby="title desc">
+  <title id="title">GPU 性能分析的两阶段工作流</title>
+  <desc id="desc">先用 System Profiler 看整体时间线，再用 Compute Profiler 深挖热点 Kernel。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#f7f5ff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-opacity=".12"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1080" height="520" rx="24" fill="url(#bg)"/>
+  <text x="540" y="55" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#172033">先看全局，再挖单点</text>
+
+  <g filter="url(#shadow)">
+    <rect x="55" y="115" width="285" height="280" rx="22" fill="#fff" stroke="#38bdf8" stroke-width="3"/>
+    <circle cx="102" cy="163" r="25" fill="#0ea5e9"/><text x="102" y="172" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="white">1</text>
+    <text x="145" y="172" font-family="sans-serif" font-size="25" font-weight="700" fill="#075985">System Profiler</text>
+    <text x="82" y="220" font-family="sans-serif" font-size="19" fill="#334155">MUSA：msys</text>
+    <text x="82" y="252" font-family="sans-serif" font-size="19" fill="#334155">CUDA：nsys</text>
+    <line x1="82" y1="277" x2="313" y2="277" stroke="#cbd5e1"/>
+    <text x="82" y="312" font-family="sans-serif" font-size="18" fill="#334155">看 CPU / GPU 时间线</text>
+    <text x="82" y="343" font-family="sans-serif" font-size="18" fill="#334155">找空洞、拷贝、同步</text>
+    <text x="82" y="374" font-family="sans-serif" font-size="18" font-weight="700" fill="#0369a1">答：哪里慢？</text>
+  </g>
+
+  <path d="M365 255 H470" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="385" y="203" width="72" height="38" rx="19" fill="#e2e8f0"/><text x="421" y="229" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155">热点</text>
+
+  <g filter="url(#shadow)">
+    <rect x="490" y="115" width="285" height="280" rx="22" fill="#fff" stroke="#a78bfa" stroke-width="3"/>
+    <circle cx="537" cy="163" r="25" fill="#8b5cf6"/><text x="537" y="172" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="white">2</text>
+    <text x="580" y="172" font-family="sans-serif" font-size="25" font-weight="700" fill="#5b21b6">Compute Profiler</text>
+    <text x="517" y="220" font-family="sans-serif" font-size="19" fill="#334155">MUSA：mcu</text>
+    <text x="517" y="252" font-family="sans-serif" font-size="19" fill="#334155">CUDA：ncu</text>
+    <line x1="517" y1="277" x2="748" y2="277" stroke="#cbd5e1"/>
+    <text x="517" y="312" font-family="sans-serif" font-size="18" fill="#334155">看计算、访存、Occupancy</text>
+    <text x="517" y="343" font-family="sans-serif" font-size="18" fill="#334155">看 Warp 在等什么</text>
+    <text x="517" y="374" font-family="sans-serif" font-size="18" font-weight="700" fill="#6d28d9">答：为什么慢？</text>
+  </g>
+
+  <path d="M800 255 H905" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)">
+    <rect x="925" y="165" width="110" height="180" rx="22" fill="#fff" stroke="#34d399" stroke-width="3"/>
+    <text x="980" y="218" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#047857">优化</text>
+    <text x="980" y="258" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#334155">只改</text>
+    <text x="980" y="287" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#334155">一件事</text>
+    <text x="980" y="322" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="700" fill="#047857">然后复测</text>
+  </g>
+
+  <path d="M980 370 C980 465 200 480 200 420" fill="none" stroke="#10b981" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+  <text x="580" y="472" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#047857">回到端到端基线，确认真的变快</text>
+</svg>

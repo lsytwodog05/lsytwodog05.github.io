@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title desc">
+  <title id="title">Roofline 模型示意图</title>
+  <desc id="desc">左侧斜线是内存带宽上限，右侧水平线是计算峰值上限，交点是 Ridge Point。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7fbff"/>
+      <stop offset="1" stop-color="#faf7ff"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="960" height="620" rx="22" fill="url(#bg)"/>
+
+  <path d="M110 520 L110 70" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M110 520 L885 520" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="36" y="300" transform="rotate(-90 36 300)" text-anchor="middle" font-size="22" fill="#172033" font-family="sans-serif">Attainable Performance（FLOP/s）</text>
+  <text x="505" y="582" text-anchor="middle" font-size="22" fill="#172033" font-family="sans-serif">Arithmetic Intensity（FLOP/Byte）</text>
+
+  <path d="M145 492 L500 150 L850 150" fill="none" stroke="#7c3aed" stroke-width="8" stroke-linejoin="round"/>
+  <text x="250" y="350" transform="rotate(-44 250 350)" font-size="21" fill="#4f46e5" font-weight="700" font-family="sans-serif">带宽上限 B × I</text>
+  <text x="675" y="130" text-anchor="middle" font-size="21" fill="#7c3aed" font-weight="700" font-family="sans-serif">计算峰值 Pₚₑₐₖ</text>
+
+  <line x1="500" y1="150" x2="500" y2="520" stroke="#64748b" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="500" cy="150" r="10" fill="#111827"/>
+  <text x="500" y="105" text-anchor="middle" font-size="20" fill="#111827" font-weight="700" font-family="sans-serif">Ridge Point（拐点）</text>
+  <text x="500" y="548" text-anchor="middle" font-size="17" fill="#475569" font-family="sans-serif">I* = Pₚₑₐₖ / Bₚₑₐₖ</text>
+
+  <text x="270" y="475" text-anchor="middle" font-size="25" fill="#0369a1" font-weight="700" font-family="sans-serif">Memory-bound 区域</text>
+  <text x="700" y="475" text-anchor="middle" font-size="25" fill="#b45309" font-weight="700" font-family="sans-serif">Compute-bound 区域</text>
+
+  <circle cx="300" cy="374" r="11" fill="#0284c7" stroke="white" stroke-width="4"/>
+  <text x="315" y="403" font-size="18" fill="#075985" font-weight="700" font-family="sans-serif">A：低算术强度</text>
+  <line x1="300" y1="374" x2="300" y2="343" stroke="#0284c7" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <circle cx="690" cy="236" r="11" fill="#f59e0b" stroke="white" stroke-width="4"/>
+  <text x="708" y="265" font-size="18" fill="#92400e" font-weight="700" font-family="sans-serif">B：高算术强度</text>
+  <line x1="690" y1="236" x2="690" y2="150" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <circle cx="370" cy="455" r="11" fill="#dc2626" stroke="white" stroke-width="4"/>
+  <text x="390" y="450" font-size="17" fill="#991b1b" font-weight="700" font-family="sans-serif">C：离屋顶还很远</text>
+  <text x="390" y="472" font-size="16" fill="#991b1b" font-family="sans-serif">可能是 latency / occupancy 等问题</text>
+</svg>
