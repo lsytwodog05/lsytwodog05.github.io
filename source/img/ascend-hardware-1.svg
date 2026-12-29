@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1118.2649999999999 371.6" width="1118.2649999999999" height="371.6" style="--bg:#f7fafc;--fg:#173452;--accent:#007876;background:var(--bg)">
+<style>
+  text { font-family: 'sans-serif', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="475.162,76.9 475.162,94.9 162.313,94.9 162.313,112.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="475.162,76.9 475.162,94.9 475.1619999999999,94.9 475.1619999999999,112.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="475.162,76.9 475.162,94.9 868.0389999999999,94.9 868.0389999999999,112.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="B1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="162.313,149.8 162.313,167.8 70,167.8 70,185.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="B2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="162.313,149.8 162.313,167.8 162.313,167.8 162.313,185.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="B3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="162.313,149.8 162.313,167.8 258.93899999999996,167.8 258.93899999999996,185.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="C1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="475.1619999999999,149.8 475.1619999999999,167.8 367.05049999999994,167.8 367.05049999999994,185.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="C2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="475.1619999999999,149.8 475.1619999999999,167.8 475.1619999999999,167.8 475.1619999999999,185.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="C3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="475.1619999999999,149.8 475.1619999999999,167.8 654.78,167.8 654.78,185.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C2" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="475.1619999999999,222.70000000000002 475.1619999999999,282.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C3" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="654.78,222.70000000000002 654.78,282.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="D1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="868.0389999999999,149.8 868.0389999999999,167.8 758.0749999999999,167.8 758.0749999999999,185.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="D2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="868.0389999999999,149.8 868.0389999999999,167.8 868.039,167.8 868.039,185.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="D3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="868.0389999999999,149.8 868.0389999999999,167.8 1007.6429999999999,167.8 1007.6429999999999,185.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="A" data-label="华为昇腾 Ascend" data-shape="rectangle">
+  <rect x="400.4645" y="40" width="149.39499999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="475.162" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">华为昇腾 Ascend</text>
+</g>
+<g class="node" data-id="B" data-label="310 系列" data-shape="rectangle">
+  <rect x="116.5145" y="112.9" width="91.597" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="162.313" y="131.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">310 系列</text>
+</g>
+<g class="node" data-id="C" data-label="910 系列" data-shape="rectangle">
+  <rect x="429.36349999999993" y="112.9" width="91.597" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="475.1619999999999" y="131.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">910 系列</text>
+</g>
+<g class="node" data-id="D" data-label="950 及后续系列" data-shape="rectangle">
+  <rect x="797.7874999999999" y="112.9" width="140.503" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="868.0389999999999" y="131.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">950 及后续系列</text>
+</g>
+<g class="node" data-id="B1" data-label="310" data-shape="rectangle">
+  <rect x="40" y="185.8" width="60" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="70" y="204.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">310</text>
+</g>
+<g class="node" data-id="B2" data-label="310P" data-shape="rectangle">
+  <rect x="128" y="185.8" width="68.62599999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="162.313" y="204.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">310P</text>
+</g>
+<g class="node" data-id="B3" data-label="310B" data-shape="rectangle">
+  <rect x="224.62599999999998" y="185.8" width="68.62599999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="258.93899999999996" y="204.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">310B</text>
+</g>
+<g class="node" data-id="C1" data-label="910 初代" data-shape="rectangle">
+  <rect x="321.25199999999995" y="185.8" width="91.597" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="367.05049999999994" y="204.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">910 初代</text>
+</g>
+<g class="node" data-id="C2" data-label="910B" data-shape="rectangle">
+  <rect x="440.84899999999993" y="185.8" width="68.62599999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="475.1619999999999" y="204.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">910B</text>
+</g>
+<g class="node" data-id="C3" data-label="910C" data-shape="rectangle">
+  <rect x="620.467" y="185.8" width="68.62599999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="654.78" y="204.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">910C</text>
+</g>
+<g class="node" data-id="E" data-label="Atlas A2 数据中心产品" data-shape="rectangle">
+  <rect x="384.53299999999996" y="282.70000000000005" width="181.25799999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="475.1619999999999" y="301.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Atlas A2 数据中心产品</text>
+</g>
+<g class="node" data-id="F" data-label="Atlas A3 产品" data-shape="rectangle">
+  <rect x="593.7909999999999" y="282.70000000000005" width="121.978" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="654.78" y="301.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Atlas A3 产品</text>
+</g>
+<g class="node" data-id="D1" data-label="950PR" data-shape="rectangle">
+  <rect x="717.093" y="185.8" width="81.964" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="758.0749999999999" y="204.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">950PR</text>
+</g>
+<g class="node" data-id="D2" data-label="950DT" data-shape="rectangle">
+  <rect x="827.057" y="185.8" width="81.964" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="868.039" y="204.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">950DT</text>
+</g>
+<g class="node" data-id="D3" data-label="960 / 970 路线图" data-shape="rectangle">
+  <rect x="937.021" y="185.8" width="141.24399999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1007.6429999999999" y="204.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">960 / 970 路线图</text>
+</g>
+</svg>

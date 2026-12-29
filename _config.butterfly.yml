@@ -14,6 +14,7 @@ menu:
   AI Infra || fas fa-microchip:
     全部文章: /categories/AI-Infra/ || fas fa-list
     MUSA 学习笔记: /categories/AI-Infra/MUSA/ || fas fa-book
+    华为算子优化: /categories/AI-Infra/华为算子优化/ || fas fa-layer-group
     面试拾遗: /categories/AI-Infra/面试拾遗/ || fas fa-comments
   归档: /archives/ || fas fa-archive
   标签: /tags/ || fas fa-tags
